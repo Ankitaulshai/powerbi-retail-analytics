@@ -67,7 +67,10 @@ The project uses employee-related data containing:
 ## 🖼️ Dashboard Preview
 
 <img width="1010" height="674" alt="customer analytics" src="https://github.com/user-attachments/assets/399f8052-02bf-4f3f-9125-09b5305b30a1" />
-
+<img width="1323" height="745" alt="executive summary" src="https://github.com/user-attachments/assets/f0bab0c3-eb07-47ac-847c-358d0281b2c9" />
+<img width="1322" height="725" alt="sales analytics" src="https://github.com/user-attachments/assets/43cc75e7-6d40-483b-bdd1-2b777a0e4559" />
+<img width="1088" height="718" alt="Region analytics" src="https://github.com/user-attachments/assets/dabe4af8-a99c-4972-a257-baeb77d9b000" />
+<img width="557" height="697" alt="Forecasting" src="https://github.com/user-attachments/assets/b2b68594-b79c-4727-b497-b7d7e50f5a90" />
 
 
 ---
