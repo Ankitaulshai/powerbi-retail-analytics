@@ -66,7 +66,9 @@ The project uses employee-related data containing:
 
 ## 🖼️ Dashboard Preview
 
-![Employee Dashboard](dashboard_screenshot.png)
+<img width="1010" height="674" alt="customer analytics" src="https://github.com/user-attachments/assets/399f8052-02bf-4f3f-9125-09b5305b30a1" />
+
+
 
 ---
 
